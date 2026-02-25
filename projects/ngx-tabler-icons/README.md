@@ -1,101 +1,140 @@
-# Ngx Tabler Icons
+# ngx-tabler-icons
 
-Welcome to the `NgxTablerIcons` library! This library allows you to effortlessly incorporate [Tabler Icons](https://tabler-icons.io/) within your Angular applications, enhancing your app's user interface with aesthetically pleasing, vector-based icons.
+Angular library to use [Tabler Icons](https://tabler-icons.io/) with a single component: `i-tabler-icon`.
 
----
-
-#### Important:
-
-At first glance, the library may seem hefty, but it's important to note that it contains all 4018 icons from [Tabler Icons](https://tabler-icons.io/). However, rest assured that this library is fully tree-shakable. In your final bundle, only the icons that you actually use will be included, which helps to optimize the size and performance of your applicat
-
----
-
-## Angular version compatibility
+## Compatibility
 
 | Angular | ngx-tabler-icons |
-|---------|------------------|
-| 14-16   | 1.0.0            |
-| 17      | 2.x              |
+| --- | --- |
+| 20 - 21 | 3.x |
 
-## Acknowledgements
+## Install
 
-I would like to express our deepest gratitude to the [Tabler Icons](https://tabler-icons.io/) team for creating and providing such a diverse and beautiful set of icons. The elegance and simplicity of Tabler Icons significantly enrich the user experience of our library, making the visual interface more engaging and intuitive.
-
-## Features
-
-- Easily integrate Tabler Icons in your Angular projects.
-- Explore a wide range of icons to match your app’s design.
-- SVG-based icons ensure a crisp display on all screen sizes and resolutions.
-- Customizable icon size, color, and other SVG properties.
-- All the icons from https://tabler-icons.io are available.
-
-## Usage
-
-_1. Install the package_
-
-```sh
+```bash
 npm install ngx-tabler-icons
-# or
-yarn add ngx-tabler-icons
-
-# or
-pnpm install ngx-tabler-icons
 ```
 
-_2. Import the icon that you want to use_
+## Quick Start (Standalone)
+
+Register only the icons you need in `app.config.ts`:
 
 ```ts
-@NgModule({
-  imports: [ITabler2faModule],
-})
-export class Module {}
+import { ApplicationConfig } from '@angular/core';
+import { provideIcons } from 'ngx-tabler-icons';
+import { IconHeartFilled, IconHome, IconUser } from 'ngx-tabler-icons/icons';
+
+export const appConfig: ApplicationConfig = {
+  providers: [
+    provideIcons({
+      IconHome,
+      IconUser,
+      IconHeartFilled,
+    }),
+  ],
+};
 ```
 
+Use the component in your feature component:
+
 ```ts
+import { Component } from '@angular/core';
+import { ITablerIcon } from 'ngx-tabler-icons';
+
 @Component({
-  standalon: true,
-  imports: [ITabler2faModule],
+  selector: 'app-example',
+  standalone: true,
+  imports: [ITablerIcon],
+  template: `
+    <i-tabler-icon name="home" />
+    <i-tabler-icon name="user" [size]="20" />
+    <i-tabler-icon name="heart-filled" [size]="22" />
+  `,
 })
-export class Component {}
+export class ExampleComponent {}
 ```
 
-_3. Use it in your template_
+## Inputs
 
-```html
-<i-tabler-2fa></i-tabler-2fa>
-```
+| Input | Type | Default | Notes |
+| --- | --- | --- | --- |
+| `name` | `IconName` | required | Kebab-case icon name (`home`, `heart-filled`, etc.) |
+| `size` | `number` | `24` | Width and height in px |
+| `strokeWidth` | `number` | `1.5` | For `-filled` icons it is forced to `0` |
 
-_4. Attributes_
-| Attribute | Description | Default value|
-|---------|----------------------|----|
-| size | Set the height and width of the icon | 24 |
-| strokeWidth | Set the stroke width of the icon| 1.5 |
+## Typed icon names
 
-_5. If you want to change the default strokeWidth of all the icons, you just need to provide the following value in your app.module.ts_
+The library exports:
+
+- `IconName`: union of all generated icon names.
+- `IconNameFromRegistry<T>`: derive names from your provided icon object.
 
 ```ts
-@NgModule({
-  ...
-  providers: [{ provide: 'TABLER_ICON_STROKE_WIDTH', useValue: 3 }],
-  ...
-})
+import { IconNameFromRegistry } from 'ngx-tabler-icons';
+import { IconHome, IconUser } from 'ngx-tabler-icons/icons';
+
+const appIcons = {
+  IconHome,
+  IconUser,
+} as const;
+
+type AppIconName = IconNameFromRegistry<typeof appIcons>; // 'home' | 'user'
 ```
 
-## To build the icons
+## NgModule usage
 
-If [Tabler Icons](https://tabler-icons.io/) releases a new version of their library with additional icons, follow these steps to update and generate the icons:
+If your app still uses NgModules, register providers in your module and import `ITablerIcon` where needed.
 
-1. Run `npm run generate:icons` from the workspace root.
-2. The generator downloads `tabler/tabler-icons` directly from GitHub and reads:
-   - `icons/outline`
-   - `icons/filled`
-3. Generated files are written to:
-   - `projects/ngx-tabler-icons/src/lib/icons/svg/*`
-   - `projects/ngx-tabler-icons/src/lib/icons/index.ts`
-   - `projects/ngx-tabler-icons/src/lib/icon-names.generated.ts`
-4. Optional: set a fixed branch/tag with `TABLER_ICONS_REF`, for example:
-   - `TABLER_ICONS_REF=v3.37.1 npm run generate:icons`
+```ts
+import { NgModule } from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { provideIcons } from 'ngx-tabler-icons';
+import { IconHome } from 'ngx-tabler-icons/icons';
+
+@NgModule({
+  imports: [BrowserModule],
+  providers: [provideIcons({ IconHome })],
+})
+export class AppModule {}
+```
+
+## Update/generate icon sources (maintainers)
+
+This project generates icon constants from the upstream GitHub repo (`tabler/tabler-icons`) using:
+
+```bash
+npm run generate:icons
+```
+
+What it reads:
+
+- `icons/outline`
+- `icons/filled`
+
+Generated outputs:
+
+- `projects/ngx-tabler-icons/icons/svg/*`
+- `projects/ngx-tabler-icons/icons/index.ts`
+- `projects/ngx-tabler-icons/src/lib/icon-names.generated.ts`
+
+Optional env vars:
+
+- `TABLER_ICONS_REF` (default: `main`)
+- `TABLER_ICONS_OWNER` (default: `tabler`)
+- `TABLER_ICONS_REPO` (default: `tabler-icons`)
+
+Example:
+
+```bash
+TABLER_ICONS_REF=v3.37.1 npm run generate:icons
+```
+
+## Migration from old API
+
+If you were using generated components like `<i-tabler-2fa>` or modules like `ITabler2faModule`, migrate to:
+
+- `provideIcons({ IconXxx })`
+- `<i-tabler-icon name="xxx">`
 
 ## Contributing
 
-Feel free to contribute to this project by submitting issues or pull requests. We appreciate your feedback and support in making this library better!
+PRs and issues are welcome.

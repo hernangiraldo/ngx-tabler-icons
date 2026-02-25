@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 
 @Component({
-    selector: 'i-tabler-root',
-    template: `
+  selector: 'i-tabler-root',
+  standalone: false,
+  template: `
     <div>
       <h1>Ngx Tabler Icons</h1>
+      <i-tabler-icon name="home"></i-tabler-icon>
     </div>
   `,
-    standalone: false
 })
 export class AppComponent {}

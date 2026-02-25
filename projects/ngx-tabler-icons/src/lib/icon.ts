@@ -21,8 +21,7 @@ import { upperCamelCase } from './utils';
     '[style.height.px]': 'size()',
     '[style.stroke-width]': 'isIconFilled() ? 0 : strokeWidth()',
   },
-  styles: [
-    `
+  styles: `
       :host {
         display: inline-block;
         line-height: 0;
@@ -34,7 +33,6 @@ import { upperCamelCase } from './utils';
         stroke-width: inherit;
       }
     `,
-  ],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ITablerIcon {

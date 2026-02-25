@@ -15,6 +15,9 @@
     "paths": {
       "ngx-tabler-icons": [
         "dist/ngx-tabler-icons"
+      ],
+      "ngx-tabler-icons/icons": [
+        "dist/ngx-tabler-icons/icons"
       ]
     },
     "declaration": false,

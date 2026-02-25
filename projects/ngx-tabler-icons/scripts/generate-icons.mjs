@@ -18,9 +18,11 @@ const REPO_OWNER = process.env.TABLER_ICONS_OWNER ?? 'tabler';
 const REPO_NAME = process.env.TABLER_ICONS_REPO ?? 'tabler-icons';
 const REPO_REF = process.env.TABLER_ICONS_REF ?? 'main';
 
+const PROJECT_ROOT = resolve(__dirname, '..');
 const LIB_ROOT = resolve(__dirname, '../src/lib');
-const ICONS_DEST_DIR = resolve(LIB_ROOT, 'icons/svg');
-const ICONS_INDEX_FILE = resolve(LIB_ROOT, 'icons/index.ts');
+const ICONS_ENTRYPOINT_ROOT = resolve(PROJECT_ROOT, 'icons');
+const ICONS_DEST_DIR = resolve(ICONS_ENTRYPOINT_ROOT, 'svg');
+const ICONS_INDEX_FILE = resolve(ICONS_ENTRYPOINT_ROOT, 'index.ts');
 const ICON_NAMES_FILE = resolve(LIB_ROOT, 'icon-names.generated.ts');
 
 const OUTLINE_SVG_ATTRS = [
@@ -112,9 +114,10 @@ function main() {
     const exports = [];
     const iconNames = [];
 
+    rmSync(resolve(LIB_ROOT, 'icons'), { recursive: true, force: true });
     rmSync(ICONS_DEST_DIR, { recursive: true, force: true });
     ensureDir(ICONS_DEST_DIR);
-    ensureDir(resolve(LIB_ROOT, 'icons'));
+    ensureDir(ICONS_ENTRYPOINT_ROOT);
 
     for (const variant of ICON_VARIANTS) {
       const sourceDir = join(repoDir, 'icons', variant.dir);
