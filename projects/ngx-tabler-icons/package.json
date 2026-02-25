@@ -17,8 +17,8 @@
   "author": "Hernán Giraldo",
   "license": "MIT",
   "peerDependencies": {
-    "@angular/common": "14 - 17",
-    "@angular/core": "14 - 17"
+    "@angular/common": "17 - 20",
+    "@angular/core": "17 - 20"
   },
   "dependencies": {
     "tslib": "^2.0.0"

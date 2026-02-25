@@ -85,11 +85,16 @@ _5. If you want to change the default strokeWidth of all the icons, you just nee
 
 If [Tabler Icons](https://tabler-icons.io/) releases a new version of their library with additional icons, follow these steps to update and generate the icons:
 
-1. Visit the Tabler Icons website.
-2. Locate and download the latest JSON file containing the icon data.
-3. Replace the content of the icons.json file with the downloaded JSON data.
-4. Execute the command ./generate-icons.sh in your terminal or command prompt.
-5. Once the command runs successfully, the new icons will be generated and ready for use.
+1. Run `npm run generate:icons` from the workspace root.
+2. The generator downloads `tabler/tabler-icons` directly from GitHub and reads:
+   - `icons/outline`
+   - `icons/filled`
+3. Generated files are written to:
+   - `projects/ngx-tabler-icons/src/lib/icons/svg/*`
+   - `projects/ngx-tabler-icons/src/lib/icons/index.ts`
+   - `projects/ngx-tabler-icons/src/lib/icon-names.generated.ts`
+4. Optional: set a fixed branch/tag with `TABLER_ICONS_REF`, for example:
+   - `TABLER_ICONS_REF=v3.37.1 npm run generate:icons`
 
 ## Contributing
 

@@ -1,55 +1,69 @@
-import { NgStyle } from '@angular/common';
-import { Component, computed, input } from '@angular/core';
-
-const icons = {};
-
-type RemoveIconPrefix<S extends string> = S extends `Icon${infer Rest}`
-  ? Rest
-  : S;
-
-type PascalCaseToKebabCase<
-  S extends string,
-  IsRest extends boolean = false,
-> = S extends `${infer P1}${infer P2}`
-  ? P1 extends Uppercase<P1>
-    ? `${IsRest extends true ? '-' : ''}${Lowercase<P1>}${PascalCaseToKebabCase<
-        P2,
-        true
-      >}`
-    : `${P1}${PascalCaseToKebabCase<P2, true>}`
-  : Lowercase<S>;
-
-type KebabCaseIconTypes = {
-  [K in keyof typeof icons as PascalCaseToKebabCase<
-    RemoveIconPrefix<K>
-  >]: (typeof icons)[K];
-};
-
-export type IconType = keyof KebabCaseIconTypes;
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  effect,
+  ElementRef,
+  inject,
+  input,
+  untracked,
+} from '@angular/core';
+import { TABLER_ICONS } from './icons.token';
+import { IconExportName, IconName, IconRegistry } from './types';
+import { upperCamelCase } from './utils';
 
 @Component({
-  selector: 'app-icon',
-  imports: [NgStyle],
-  providers: [],
-  template: ` <i-tabler
-    [ngStyle]="{
-      strokeWidth: isIconFilled() ? 0 : strokeWidth(),
-      width: size() + 'px',
-      height: size() + 'px'
-    }"
-    [name]="name()"></i-tabler>`,
-  styles: `
-    :host {
-      display: inline-flex;
-    }
-  `,
+  selector: 'i-tabler-icon',
+  standalone: true,
+  template: `<ng-content />`,
+  host: {
+    '[style.width.px]': 'size()',
+    '[style.height.px]': 'size()',
+    '[style.stroke-width]': 'isIconFilled() ? 0 : strokeWidth()',
+  },
+  styles: [
+    `
+      :host {
+        display: inline-block;
+        line-height: 0;
+      }
+
+      :host svg {
+        width: 100%;
+        height: 100%;
+        stroke-width: inherit;
+      }
+    `,
+  ],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class Icon {
-  name = input.required<IconType>();
-  size = input<string>('24');
+export class ITablerIcon {
+  readonly #elem = inject<ElementRef<HTMLElement>>(ElementRef);
+  readonly #iconPacks = inject(TABLER_ICONS, { optional: true }) ?? [];
+
+  name = input.required<IconName>();
+  size = input<number>(24);
   strokeWidth = input<number>(1.5);
 
+  readonly #icons = computed<IconRegistry>(() =>
+    Object.assign({}, ...this.#iconPacks)
+  );
+
   isIconFilled = computed(() => {
-    return this.name().includes('filled');
+    return this.name().endsWith('-filled');
+  });
+
+  readonly #svg = computed(() => {
+    const iconName = this.name();
+    const iconExportName = `Icon${upperCamelCase(iconName)}` as IconExportName;
+    return this.#icons()[iconExportName] ?? '';
+  });
+
+  readonly #renderSvg = effect(() => {
+    const svg = this.#svg();
+
+    untracked(() => {
+      this.#elem.nativeElement.innerHTML = svg;
+    });
   });
 }
