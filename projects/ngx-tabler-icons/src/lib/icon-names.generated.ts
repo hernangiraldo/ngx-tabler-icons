@@ -9,6 +9,8 @@ export const iconNames = [
   'access-point',
   'accessible-off',
   'accessible',
+  'acorn',
+  'acrobatic',
   'activity-heartbeat',
   'activity',
   'ad-2',
@@ -44,6 +46,9 @@ export const iconNames = [
   'adjustments',
   'aerial-lift',
   'affiliate',
+  'ai-agent',
+  'ai-agents',
+  'ai-gateway',
   'ai',
   'air-balloon',
   'air-conditioning-disabled',
@@ -127,6 +132,7 @@ export const iconNames = [
   'aperture',
   'api-app-off',
   'api-app',
+  'api-book',
   'api-off',
   'api',
   'app-window',
@@ -397,6 +403,7 @@ export const iconNames = [
   'ballpen-off',
   'ballpen',
   'ban',
+  'banana',
   'bandage-off',
   'bandage',
   'barbell-off',
@@ -569,6 +576,7 @@ export const iconNames = [
   'border-top-plus',
   'border-top',
   'border-vertical',
+  'bot-id',
   'bottle-off',
   'bottle',
   'bounce-left',
@@ -649,6 +657,7 @@ export const iconNames = [
   'brand-arc',
   'brand-asana',
   'brand-astro',
+  'brand-audible',
   'brand-auth0',
   'brand-aws',
   'brand-azure',
@@ -779,10 +788,12 @@ export const iconNames = [
   'brand-hipchat',
   'brand-html5',
   'brand-inertia',
+  'brand-infakt',
   'brand-instagram',
   'brand-intercom',
   'brand-itch',
   'brand-javascript',
+  'brand-jira',
   'brand-juejin',
   'brand-kako-talk',
   'brand-kbin',
@@ -895,6 +906,7 @@ export const iconNames = [
   'brand-stackoverflow',
   'brand-stackshare',
   'brand-steam',
+  'brand-stellar',
   'brand-stocktwits',
   'brand-storj',
   'brand-storybook',
@@ -942,6 +954,7 @@ export const iconNames = [
   'brand-unsplash',
   'brand-upwork',
   'brand-valorant',
+  'brand-vechain',
   'brand-vercel',
   'brand-vimeo',
   'brand-vinted',
@@ -1036,6 +1049,7 @@ export const iconNames = [
   'building-cog',
   'building-community',
   'building-cottage',
+  'building-eiffel-tower',
   'building-estate',
   'building-factory-2',
   'building-factory',
@@ -1134,6 +1148,7 @@ export const iconNames = [
   'camera',
   'camper',
   'campfire',
+  'canary',
   'cancel',
   'candle',
   'candy-off',
@@ -1150,13 +1165,17 @@ export const iconNames = [
   'car-4wd',
   'car-crane',
   'car-crash',
+  'car-door',
   'car-fan-1',
   'car-fan-2',
   'car-fan-3',
   'car-fan-auto',
   'car-fan',
   'car-garage',
+  'car-lifter',
+  'car-off-road',
   'car-off',
+  'car-suspension',
   'car-suv',
   'car-turbine',
   'car',
@@ -1293,6 +1312,7 @@ export const iconNames = [
   'chevrons-up-right',
   'chevrons-up',
   'chisel',
+  'chocolate',
   'christmas-ball',
   'christmas-tree-off',
   'christmas-tree',
@@ -1431,8 +1451,13 @@ export const iconNames = [
   'circle-number-8',
   'circle-number-9',
   'circle-off',
+  'circle-open-arrow-down',
+  'circle-open-arrow-left',
+  'circle-open-arrow-right',
+  'circle-open-arrow-up',
   'circle-percentage',
   'circle-plus-2',
+  'circle-plus-minus',
   'circle-plus',
   'circle-rectangle-off',
   'circle-rectangle',
@@ -1463,6 +1488,8 @@ export const iconNames = [
   'circuit-voltmeter',
   'clear-all',
   'clear-formatting',
+  'clef-staff',
+  'clef',
   'click',
   'cliff-jumping',
   'clipboard-check',
@@ -1558,6 +1585,7 @@ export const iconNames = [
   'clover-2',
   'clover',
   'clubs',
+  'code-ai',
   'code-asterisk',
   'code-circle-2',
   'code-circle',
@@ -1569,6 +1597,7 @@ export const iconNames = [
   'code-variable-plus',
   'code-variable',
   'code',
+  'codeblock',
   'coffee-off',
   'coffee',
   'coffin',
@@ -1611,6 +1640,7 @@ export const iconNames = [
   'confetti',
   'confucius',
   'congruent-to',
+  'connection',
   'container-off',
   'container',
   'contract',
@@ -1660,10 +1690,12 @@ export const iconNames = [
   'creative-commons-sa',
   'creative-commons-zero',
   'creative-commons',
+  'credit-card-hand',
   'credit-card-off',
   'credit-card-pay',
   'credit-card-refund',
   'credit-card',
+  'credits',
   'cricket',
   'crop-1-1',
   'crop-16-9',
@@ -1720,6 +1752,7 @@ export const iconNames = [
   'currency-frank',
   'currency-guarani',
   'currency-hryvnia',
+  'currency-husd',
   'currency-iranian-rial',
   'currency-kip',
   'currency-krone-czech',
@@ -1753,12 +1786,14 @@ export const iconNames = [
   'currency-som',
   'currency-taka',
   'currency-tenge',
+  'currency-tether',
   'currency-tugrik',
   'currency-won',
   'currency-xrp',
   'currency-yen-off',
   'currency-yen',
   'currency-yuan',
+  'currency-zcash',
   'currency-zloty',
   'currency',
   'current-location-off',
@@ -1799,6 +1834,8 @@ export const iconNames = [
   'desk',
   'details-off',
   'details',
+  'device-3d-camera',
+  'device-3d-lens',
   'device-airpods-case',
   'device-airpods',
   'device-airtag',
@@ -1807,6 +1844,7 @@ export const iconNames = [
   'device-camera-phone',
   'device-cctv-off',
   'device-cctv',
+  'device-computer-camera-2',
   'device-computer-camera-off',
   'device-computer-camera',
   'device-desktop-analytics',
@@ -1931,6 +1969,7 @@ export const iconNames = [
   'device-nintendo',
   'device-projector',
   'device-remote',
+  'device-screen',
   'device-sd-card',
   'device-sim-1',
   'device-sim-2',
@@ -2053,6 +2092,7 @@ export const iconNames = [
   'dog',
   'door-enter',
   'door-exit',
+  'door-hanger',
   'door-off',
   'door',
   'dots-circle-horizontal',
@@ -2092,11 +2132,13 @@ export const iconNames = [
   'droplet',
   'droplets',
   'dual-screen',
+  'dumbbell',
   'dumpling',
   'e-passport',
   'ear-off',
   'ear-scan',
   'ear',
+  'earphone-bluetooth',
   'ease-in-control-point',
   'ease-in-out-control-points',
   'ease-in-out',
@@ -2114,6 +2156,7 @@ export const iconNames = [
   'eggs',
   'elevator-off',
   'elevator',
+  'email-stamp',
   'emergency-bed',
   'empathize-off',
   'empathize',
@@ -2135,6 +2178,7 @@ export const iconNames = [
   'exclamation-circle',
   'exclamation-mark-off',
   'exclamation-mark',
+  'exercise-ball',
   'explicit-off',
   'explicit',
   'exposure-0',
@@ -2340,6 +2384,8 @@ export const iconNames = [
   'fire-hydrant-off',
   'fire-hydrant',
   'firetruck',
+  'firewall-check',
+  'firewall-flame',
   'first-aid-kit-off',
   'first-aid-kit',
   'fish-bone',
@@ -2389,6 +2435,7 @@ export const iconNames = [
   'float-left',
   'float-none',
   'float-right',
+  'flood',
   'flower-off',
   'flower',
   'focus-2',
@@ -2424,6 +2471,7 @@ export const iconNames = [
   'folder',
   'folders-off',
   'folders',
+  'foodsteps',
   'forbid-2',
   'forbid',
   'forklift',
@@ -2488,6 +2536,7 @@ export const iconNames = [
   'git-fork',
   'git-merge',
   'git-pull-request-closed',
+  'git-pull-request-conflict',
   'git-pull-request-draft',
   'git-pull-request',
   'gizmo',
@@ -2505,6 +2554,7 @@ export const iconNames = [
   'gps',
   'gradienter',
   'grain',
+  'grape',
   'graph-off',
   'graph',
   'grave-2',
@@ -2530,6 +2580,7 @@ export const iconNames = [
   'h-4',
   'h-5',
   'h-6',
+  'hammer-drill',
   'hammer-off',
   'hammer',
   'hand-click-off',
@@ -2686,6 +2737,7 @@ export const iconNames = [
   'home-heart',
   'home-infinity',
   'home-link',
+  'home-lock',
   'home-minus',
   'home-move',
   'home-off',
@@ -2736,10 +2788,12 @@ export const iconNames = [
   'http-que',
   'http-trace-off',
   'http-trace',
+  'hula-hoop',
   'ice-cream-2',
   'ice-cream-off',
   'ice-cream',
   'ice-skating',
+  'iceberg',
   'icons-off',
   'icons',
   'id-badge-2',
@@ -2748,11 +2802,13 @@ export const iconNames = [
   'id-off',
   'id',
   'ikosaedr',
+  'image-generation',
   'image-in-picture',
   'inbox-off',
   'inbox',
   'indent-decrease',
   'indent-increase',
+  'infinity-2',
   'infinity-off',
   'infinity',
   'info-circle',
@@ -2789,6 +2845,7 @@ export const iconNames = [
   'italic',
   'jacket',
   'jetpack',
+  'jetski',
   'jewish-star',
   'join-bevel',
   'join-round',
@@ -2833,6 +2890,7 @@ export const iconNames = [
   'laurel-wreath-2',
   'laurel-wreath-3',
   'laurel-wreath',
+  'lawn-mower',
   'layers-difference',
   'layers-intersect-2',
   'layers-intersect',
@@ -2882,6 +2940,7 @@ export const iconNames = [
   'layout-sidebar',
   'layout',
   'leaf-2',
+  'leaf-maple',
   'leaf-off',
   'leaf',
   'lego-off',
@@ -2976,6 +3035,7 @@ export const iconNames = [
   'load-balancer',
   'loader-2',
   'loader-3',
+  'loader-4',
   'loader-quarter',
   'loader',
   'location-bolt',
@@ -3098,6 +3158,7 @@ export const iconNames = [
   'map-east',
   'map-exclamation',
   'map-heart',
+  'map-lock',
   'map-minus',
   'map-north',
   'map-off',
@@ -3130,6 +3191,7 @@ export const iconNames = [
   'map-route',
   'map-search',
   'map-share',
+  'map-shield',
   'map-south',
   'map-star',
   'map-up',
@@ -3206,6 +3268,7 @@ export const iconNames = [
   'menu-deep',
   'menu-order',
   'menu',
+  'mesh',
   'message-2-bolt',
   'message-2-cancel',
   'message-2-check',
@@ -3288,6 +3351,7 @@ export const iconNames = [
   'michelin-star-green',
   'michelin-star',
   'mickey',
+  'microfrontends',
   'microphone-2-off',
   'microphone-2',
   'microphone-off',
@@ -3296,6 +3360,7 @@ export const iconNames = [
   'microscope',
   'microwave-off',
   'microwave',
+  'middleware',
   'military-award',
   'military-rank',
   'milk-off',
@@ -3373,6 +3438,7 @@ export const iconNames = [
   'moon-stars',
   'moon',
   'moped',
+  'mosque',
   'motorbike',
   'mountain-off',
   'mountain',
@@ -3451,7 +3517,9 @@ export const iconNames = [
   'no-copyright',
   'no-creative-commons',
   'no-derivatives',
+  'noise-reduction',
   'north-star',
+  'notdef',
   'note-off',
   'note',
   'notebook-off',
@@ -3589,6 +3657,7 @@ export const iconNames = [
   'octahedron-plus',
   'octahedron',
   'old',
+  'olympic-torch',
   'olympics-off',
   'olympics',
   'om',
@@ -3622,6 +3691,7 @@ export const iconNames = [
   'parentheses-off',
   'parentheses',
   'parking-circle',
+  'parking-meter',
   'parking-off',
   'parking',
   'password-fingerprint',
@@ -3655,6 +3725,7 @@ export const iconNames = [
   'pencil-up',
   'pencil-x',
   'pencil',
+  'pendulum',
   'pennant-2',
   'pennant-off',
   'pennant',
@@ -3710,6 +3781,7 @@ export const iconNames = [
   'phone-x',
   'phone',
   'photo-ai',
+  'photo-alt',
   'photo-bitcoin',
   'photo-bolt',
   'photo-cancel',
@@ -3762,6 +3834,7 @@ export const iconNames = [
   'pilcrow',
   'pill-off',
   'pill',
+  'pillow',
   'pills',
   'pin-end',
   'pin-invoke',
@@ -3769,6 +3842,7 @@ export const iconNames = [
   'ping-pong',
   'pinned-off',
   'pinned',
+  'pipeline',
   'pizza-off',
   'pizza',
   'placeholder',
@@ -3827,6 +3901,7 @@ export const iconNames = [
   'plug-off',
   'plug-x',
   'plug',
+  'plunger',
   'plus-equal',
   'plus-minus',
   'plus',
@@ -3835,11 +3910,14 @@ export const iconNames = [
   'podium',
   'point-off',
   'point',
+  'pointer-2',
   'pointer-bolt',
   'pointer-cancel',
   'pointer-check',
   'pointer-code',
   'pointer-cog',
+  'pointer-collaboration-2',
+  'pointer-collaboration',
   'pointer-dollar',
   'pointer-down',
   'pointer-exclamation',
@@ -3901,7 +3979,10 @@ export const iconNames = [
   'qrcode-off',
   'qrcode',
   'question-mark',
+  'queue-pop-in',
+  'queue-pop-out',
   'quote-off',
+  'quote-open',
   'quote',
   'quotes',
   'radar-2',
@@ -4032,6 +4113,7 @@ export const iconNames = [
   'rotate-dot',
   'rotate-rectangle',
   'rotate',
+  'roulette',
   'route-2',
   'route-alt-left',
   'route-alt-right',
@@ -4050,6 +4132,7 @@ export const iconNames = [
   'rss',
   'rubber-stamp-off',
   'rubber-stamp',
+  'rugby',
   'ruler-2-off',
   'ruler-2',
   'ruler-3',
@@ -4076,8 +4159,12 @@ export const iconNames = [
   'scale-outline-off',
   'scale-outline',
   'scale',
+  'scan-cube',
   'scan-eye',
+  'scan-letter-a',
+  'scan-letter-t',
   'scan-position',
+  'scan-traces',
   'scan',
   'schema-off',
   'schema',
@@ -4109,6 +4196,7 @@ export const iconNames = [
   'section',
   'seedling-off',
   'seedling',
+  'segway',
   'select-all',
   'select',
   'selector',
@@ -4125,6 +4213,7 @@ export const iconNames = [
   'server-off',
   'server-spark',
   'server',
+  'serverless',
   'servicemark',
   'settings-2',
   'settings-ai',
@@ -4250,6 +4339,7 @@ export const iconNames = [
   'skateboard-off',
   'skateboard',
   'skateboarding',
+  'sketching',
   'skew-x',
   'skew-y',
   'ski-jumping',
@@ -4302,10 +4392,14 @@ export const iconNames = [
   'spacing-horizontal',
   'spacing-vertical',
   'spade',
+  'sparkle-2',
+  'sparkle-highlight',
+  'sparkle',
   'sparkles-2',
   'sparkles',
   'speakerphone',
   'speedboat',
+  'sphere-2',
   'sphere-off',
   'sphere-plus',
   'sphere',
@@ -4494,6 +4588,9 @@ export const iconNames = [
   'stretching-2',
   'stretching',
   'strikethrough',
+  'stroke-curved',
+  'stroke-dynamic',
+  'stroke-straight',
   'submarine',
   'subscript',
   'subtask',
@@ -4553,12 +4650,14 @@ export const iconNames = [
   'tag',
   'tags-off',
   'tags',
+  'taiwan-dollar',
   'tallymark-1',
   'tallymark-2',
   'tallymark-3',
   'tallymark-4',
   'tallymarks',
   'tank',
+  'target-2',
   'target-arrow',
   'target-off',
   'target',
@@ -4598,6 +4697,7 @@ export const iconNames = [
   'text-recognition',
   'text-resize',
   'text-scan-2',
+  'text-scan-ai',
   'text-size',
   'text-spellcheck',
   'text-wrap-column',
@@ -4711,6 +4811,7 @@ export const iconNames = [
   'trending-down',
   'trending-up-2',
   'trending-up-3',
+  'trending-up-down',
   'trending-up',
   'triangle-inverted',
   'triangle-minus-2',
@@ -4746,6 +4847,7 @@ export const iconNames = [
   'umbrella-off',
   'umbrella',
   'underline',
+  'unicycle',
   'universe',
   'unlink',
   'upload',
@@ -4764,6 +4866,7 @@ export const iconNames = [
   'user-exclamation',
   'user-heart',
   'user-hexagon',
+  'user-key',
   'user-minus',
   'user-off',
   'user-pause',
@@ -4823,7 +4926,9 @@ export const iconNames = [
   'viewport-short',
   'viewport-tall',
   'viewport-wide',
+  'vignette',
   'vinyl',
+  'vip-2',
   'vip-off',
   'vip',
   'virus-off',
@@ -4923,6 +5028,7 @@ export const iconNames = [
   'world-heart',
   'world-latitude',
   'world-longitude',
+  'world-map',
   'world-minus',
   'world-off',
   'world-pause',
@@ -4942,6 +5048,7 @@ export const iconNames = [
   'writing-sign-off',
   'writing-sign',
   'writing',
+  'x-mark',
   'x-power-y',
   'x',
   'xbox-a',
@@ -4954,6 +5061,7 @@ export const iconNames = [
   'yoga',
   'zeppelin-off',
   'zeppelin',
+  'zero-config',
   'zip',
   'zodiac-aquarius',
   'zodiac-aries',
@@ -4987,6 +5095,7 @@ export const iconNames = [
   'accessible-filled',
   'ad-circle-filled',
   'ad-filled',
+  'adjustments-horizontal-filled',
   'adjustments-filled',
   'aerial-lift-filled',
   'affiliate-filled',
@@ -5241,6 +5350,7 @@ export const iconNames = [
   'chart-pie-3-filled',
   'chart-pie-4-filled',
   'chart-pie-filled',
+  'check-filled',
   'chef-hat-filled',
   'cherry-filled',
   'chess-bishop-filled',
@@ -5249,6 +5359,8 @@ export const iconNames = [
   'chess-queen-filled',
   'chess-rook-filled',
   'chess-filled',
+  'chevron-down-filled',
+  'chevron-right-filled',
   'christmas-tree-filled',
   'circle-arrow-down-left-filled',
   'circle-arrow-down-right-filled',
@@ -5315,6 +5427,7 @@ export const iconNames = [
   'circle-x-filled',
   'circle-filled',
   'circles-filled',
+  'click-filled',
   'clipboard-check-filled',
   'clipboard-data-filled',
   'clipboard-list-filled',
@@ -5369,6 +5482,7 @@ export const iconNames = [
   'copy-minus-filled',
   'copy-plus-filled',
   'copy-x-filled',
+  'copy-filled',
   'copyleft-filled',
   'copyright-filled',
   'credit-card-filled',
@@ -5383,8 +5497,11 @@ export const iconNames = [
   'crown-filled',
   'current-location-filled',
   'dashboard-filled',
+  'database-filled',
   'device-cctv-filled',
   'device-desktop-filled',
+  'device-floppy-filled',
+  'device-gamepad-2-filled',
   'device-gamepad-3-filled',
   'device-gamepad-filled',
   'device-heart-monitor-filled',
@@ -5415,6 +5532,9 @@ export const iconNames = [
   'directions-filled',
   'disc-filled',
   'discount-filled',
+  'dots-vertical-filled',
+  'dots-filled',
+  'download-filled',
   'drop-circle-filled',
   'droplet-half-2-filled',
   'droplet-half-filled',
@@ -5425,6 +5545,7 @@ export const iconNames = [
   'ease-in-control-point-filled',
   'ease-in-out-control-points-filled',
   'ease-out-control-point-filled',
+  'edit-filled',
   'egg-cracked-filled',
   'egg-fried-filled',
   'egg-filled',
@@ -5437,6 +5558,7 @@ export const iconNames = [
   'exclamation-circle-filled',
   'explicit-filled',
   'exposure-filled',
+  'external-link-filled',
   'eye-table-filled',
   'eye-filled',
   'eyeglass-2-filled',
@@ -5524,6 +5646,7 @@ export const iconNames = [
   'guitar-pick-filled',
   'hanger-2-filled',
   'headphones-filled',
+  'headset-filled',
   'heart-broken-filled',
   'heart-filled',
   'helicopter-landing-filled',
@@ -5534,6 +5657,7 @@ export const iconNames = [
   'help-square-rounded-filled',
   'help-square-filled',
   'help-triangle-filled',
+  'help-filled',
   'hexagon-letter-a-filled',
   'hexagon-letter-b-filled',
   'hexagon-letter-c-filled',
@@ -5573,10 +5697,12 @@ export const iconNames = [
   'hexagon-number-9-filled',
   'hexagon-plus-filled',
   'hexagon-filled',
+  'home-2-filled',
   'home-filled',
   'hospital-circle-filled',
   'hourglass-filled',
   'icons-filled',
+  'id-filled',
   'info-circle-filled',
   'info-hexagon-filled',
   'info-octagon-filled',
@@ -5647,6 +5773,10 @@ export const iconNames = [
   'library-plus-filled',
   'library-filled',
   'lifebuoy-filled',
+  'link-filled',
+  'list-check-filled',
+  'list-details-filled',
+  'list-filled',
   'live-photo-filled',
   'live-view-filled',
   'location-filled',
@@ -5663,11 +5793,13 @@ export const iconNames = [
   'medical-cross-filled',
   'meeple-filled',
   'melon-filled',
+  'menu-2-filled',
   'message-2-filled',
   'message-chatbot-filled',
   'message-circle-filled',
   'message-report-filled',
   'message-filled',
+  'messages-filled',
   'meteor-filled',
   'michelin-star-filled',
   'mickey-filled',
@@ -5706,6 +5838,7 @@ export const iconNames = [
   'panorama-vertical-filled',
   'parking-circle-filled',
   'paw-filled',
+  'pencil-filled',
   'pennant-2-filled',
   'pennant-filled',
   'pentagon-filled',
@@ -5752,6 +5885,7 @@ export const iconNames = [
   'player-track-next-filled',
   'player-track-prev-filled',
   'playlist-filled',
+  'plus-filled',
   'point-filled',
   'pointer-filled',
   'polaroid-filled',
@@ -5784,9 +5918,13 @@ export const iconNames = [
   'rosette-filled',
   'salad-filled',
   'satellite-filled',
+  'scale-filled',
+  'school-filled',
   'scuba-diving-tank-filled',
+  'search-filled',
   'section-filled',
   'seedling-filled',
+  'send-filled',
   'settings-filled',
   'shield-check-filled',
   'shield-checkered-filled',
@@ -5954,10 +6092,12 @@ export const iconNames = [
   'test-pipe-2-filled',
   'thumb-down-filled',
   'thumb-up-filled',
+  'ticket-filled',
   'tilt-shift-filled',
   'timeline-event-filled',
   'toggle-left-filled',
   'toggle-right-filled',
+  'tools-kitchen-2-filled',
   'train-filled',
   'transform-filled',
   'transition-bottom-filled',
@@ -5982,8 +6122,10 @@ export const iconNames = [
   'windmill-filled',
   'windsock-filled',
   'woman-filled',
+  'world-filled',
   'writing-sign-filled',
   'writing-filled',
+  'x-filled',
   'xbox-a-filled',
   'xbox-b-filled',
   'xbox-x-filled',
@@ -6018,6 +6160,8 @@ export type IconExportName =
   'IconAccessPoint' |
   'IconAccessibleOff' |
   'IconAccessible' |
+  'IconAcorn' |
+  'IconAcrobatic' |
   'IconActivityHeartbeat' |
   'IconActivity' |
   'IconAd2' |
@@ -6053,6 +6197,9 @@ export type IconExportName =
   'IconAdjustments' |
   'IconAerialLift' |
   'IconAffiliate' |
+  'IconAiAgent' |
+  'IconAiAgents' |
+  'IconAiGateway' |
   'IconAi' |
   'IconAirBalloon' |
   'IconAirConditioningDisabled' |
@@ -6136,6 +6283,7 @@ export type IconExportName =
   'IconAperture' |
   'IconApiAppOff' |
   'IconApiApp' |
+  'IconApiBook' |
   'IconApiOff' |
   'IconApi' |
   'IconAppWindow' |
@@ -6406,6 +6554,7 @@ export type IconExportName =
   'IconBallpenOff' |
   'IconBallpen' |
   'IconBan' |
+  'IconBanana' |
   'IconBandageOff' |
   'IconBandage' |
   'IconBarbellOff' |
@@ -6578,6 +6727,7 @@ export type IconExportName =
   'IconBorderTopPlus' |
   'IconBorderTop' |
   'IconBorderVertical' |
+  'IconBotId' |
   'IconBottleOff' |
   'IconBottle' |
   'IconBounceLeft' |
@@ -6658,6 +6808,7 @@ export type IconExportName =
   'IconBrandArc' |
   'IconBrandAsana' |
   'IconBrandAstro' |
+  'IconBrandAudible' |
   'IconBrandAuth0' |
   'IconBrandAws' |
   'IconBrandAzure' |
@@ -6788,10 +6939,12 @@ export type IconExportName =
   'IconBrandHipchat' |
   'IconBrandHtml5' |
   'IconBrandInertia' |
+  'IconBrandInfakt' |
   'IconBrandInstagram' |
   'IconBrandIntercom' |
   'IconBrandItch' |
   'IconBrandJavascript' |
+  'IconBrandJira' |
   'IconBrandJuejin' |
   'IconBrandKakoTalk' |
   'IconBrandKbin' |
@@ -6904,6 +7057,7 @@ export type IconExportName =
   'IconBrandStackoverflow' |
   'IconBrandStackshare' |
   'IconBrandSteam' |
+  'IconBrandStellar' |
   'IconBrandStocktwits' |
   'IconBrandStorj' |
   'IconBrandStorybook' |
@@ -6951,6 +7105,7 @@ export type IconExportName =
   'IconBrandUnsplash' |
   'IconBrandUpwork' |
   'IconBrandValorant' |
+  'IconBrandVechain' |
   'IconBrandVercel' |
   'IconBrandVimeo' |
   'IconBrandVinted' |
@@ -7045,6 +7200,7 @@ export type IconExportName =
   'IconBuildingCog' |
   'IconBuildingCommunity' |
   'IconBuildingCottage' |
+  'IconBuildingEiffelTower' |
   'IconBuildingEstate' |
   'IconBuildingFactory2' |
   'IconBuildingFactory' |
@@ -7143,6 +7299,7 @@ export type IconExportName =
   'IconCamera' |
   'IconCamper' |
   'IconCampfire' |
+  'IconCanary' |
   'IconCancel' |
   'IconCandle' |
   'IconCandyOff' |
@@ -7159,13 +7316,17 @@ export type IconExportName =
   'IconCar4wd' |
   'IconCarCrane' |
   'IconCarCrash' |
+  'IconCarDoor' |
   'IconCarFan1' |
   'IconCarFan2' |
   'IconCarFan3' |
   'IconCarFanAuto' |
   'IconCarFan' |
   'IconCarGarage' |
+  'IconCarLifter' |
+  'IconCarOffRoad' |
   'IconCarOff' |
+  'IconCarSuspension' |
   'IconCarSuv' |
   'IconCarTurbine' |
   'IconCar' |
@@ -7302,6 +7463,7 @@ export type IconExportName =
   'IconChevronsUpRight' |
   'IconChevronsUp' |
   'IconChisel' |
+  'IconChocolate' |
   'IconChristmasBall' |
   'IconChristmasTreeOff' |
   'IconChristmasTree' |
@@ -7440,8 +7602,13 @@ export type IconExportName =
   'IconCircleNumber8' |
   'IconCircleNumber9' |
   'IconCircleOff' |
+  'IconCircleOpenArrowDown' |
+  'IconCircleOpenArrowLeft' |
+  'IconCircleOpenArrowRight' |
+  'IconCircleOpenArrowUp' |
   'IconCirclePercentage' |
   'IconCirclePlus2' |
+  'IconCirclePlusMinus' |
   'IconCirclePlus' |
   'IconCircleRectangleOff' |
   'IconCircleRectangle' |
@@ -7472,6 +7639,8 @@ export type IconExportName =
   'IconCircuitVoltmeter' |
   'IconClearAll' |
   'IconClearFormatting' |
+  'IconClefStaff' |
+  'IconClef' |
   'IconClick' |
   'IconCliffJumping' |
   'IconClipboardCheck' |
@@ -7567,6 +7736,7 @@ export type IconExportName =
   'IconClover2' |
   'IconClover' |
   'IconClubs' |
+  'IconCodeAi' |
   'IconCodeAsterisk' |
   'IconCodeCircle2' |
   'IconCodeCircle' |
@@ -7578,6 +7748,7 @@ export type IconExportName =
   'IconCodeVariablePlus' |
   'IconCodeVariable' |
   'IconCode' |
+  'IconCodeblock' |
   'IconCoffeeOff' |
   'IconCoffee' |
   'IconCoffin' |
@@ -7620,6 +7791,7 @@ export type IconExportName =
   'IconConfetti' |
   'IconConfucius' |
   'IconCongruentTo' |
+  'IconConnection' |
   'IconContainerOff' |
   'IconContainer' |
   'IconContract' |
@@ -7669,10 +7841,12 @@ export type IconExportName =
   'IconCreativeCommonsSa' |
   'IconCreativeCommonsZero' |
   'IconCreativeCommons' |
+  'IconCreditCardHand' |
   'IconCreditCardOff' |
   'IconCreditCardPay' |
   'IconCreditCardRefund' |
   'IconCreditCard' |
+  'IconCredits' |
   'IconCricket' |
   'IconCrop11' |
   'IconCrop169' |
@@ -7729,6 +7903,7 @@ export type IconExportName =
   'IconCurrencyFrank' |
   'IconCurrencyGuarani' |
   'IconCurrencyHryvnia' |
+  'IconCurrencyHusd' |
   'IconCurrencyIranianRial' |
   'IconCurrencyKip' |
   'IconCurrencyKroneCzech' |
@@ -7762,12 +7937,14 @@ export type IconExportName =
   'IconCurrencySom' |
   'IconCurrencyTaka' |
   'IconCurrencyTenge' |
+  'IconCurrencyTether' |
   'IconCurrencyTugrik' |
   'IconCurrencyWon' |
   'IconCurrencyXrp' |
   'IconCurrencyYenOff' |
   'IconCurrencyYen' |
   'IconCurrencyYuan' |
+  'IconCurrencyZcash' |
   'IconCurrencyZloty' |
   'IconCurrency' |
   'IconCurrentLocationOff' |
@@ -7808,6 +7985,8 @@ export type IconExportName =
   'IconDesk' |
   'IconDetailsOff' |
   'IconDetails' |
+  'IconDevice3dCamera' |
+  'IconDevice3dLens' |
   'IconDeviceAirpodsCase' |
   'IconDeviceAirpods' |
   'IconDeviceAirtag' |
@@ -7816,6 +7995,7 @@ export type IconExportName =
   'IconDeviceCameraPhone' |
   'IconDeviceCctvOff' |
   'IconDeviceCctv' |
+  'IconDeviceComputerCamera2' |
   'IconDeviceComputerCameraOff' |
   'IconDeviceComputerCamera' |
   'IconDeviceDesktopAnalytics' |
@@ -7940,6 +8120,7 @@ export type IconExportName =
   'IconDeviceNintendo' |
   'IconDeviceProjector' |
   'IconDeviceRemote' |
+  'IconDeviceScreen' |
   'IconDeviceSdCard' |
   'IconDeviceSim1' |
   'IconDeviceSim2' |
@@ -8062,6 +8243,7 @@ export type IconExportName =
   'IconDog' |
   'IconDoorEnter' |
   'IconDoorExit' |
+  'IconDoorHanger' |
   'IconDoorOff' |
   'IconDoor' |
   'IconDotsCircleHorizontal' |
@@ -8101,11 +8283,13 @@ export type IconExportName =
   'IconDroplet' |
   'IconDroplets' |
   'IconDualScreen' |
+  'IconDumbbell' |
   'IconDumpling' |
   'IconEPassport' |
   'IconEarOff' |
   'IconEarScan' |
   'IconEar' |
+  'IconEarphoneBluetooth' |
   'IconEaseInControlPoint' |
   'IconEaseInOutControlPoints' |
   'IconEaseInOut' |
@@ -8123,6 +8307,7 @@ export type IconExportName =
   'IconEggs' |
   'IconElevatorOff' |
   'IconElevator' |
+  'IconEmailStamp' |
   'IconEmergencyBed' |
   'IconEmpathizeOff' |
   'IconEmpathize' |
@@ -8144,6 +8329,7 @@ export type IconExportName =
   'IconExclamationCircle' |
   'IconExclamationMarkOff' |
   'IconExclamationMark' |
+  'IconExerciseBall' |
   'IconExplicitOff' |
   'IconExplicit' |
   'IconExposure0' |
@@ -8349,6 +8535,8 @@ export type IconExportName =
   'IconFireHydrantOff' |
   'IconFireHydrant' |
   'IconFiretruck' |
+  'IconFirewallCheck' |
+  'IconFirewallFlame' |
   'IconFirstAidKitOff' |
   'IconFirstAidKit' |
   'IconFishBone' |
@@ -8398,6 +8586,7 @@ export type IconExportName =
   'IconFloatLeft' |
   'IconFloatNone' |
   'IconFloatRight' |
+  'IconFlood' |
   'IconFlowerOff' |
   'IconFlower' |
   'IconFocus2' |
@@ -8433,6 +8622,7 @@ export type IconExportName =
   'IconFolder' |
   'IconFoldersOff' |
   'IconFolders' |
+  'IconFoodsteps' |
   'IconForbid2' |
   'IconForbid' |
   'IconForklift' |
@@ -8497,6 +8687,7 @@ export type IconExportName =
   'IconGitFork' |
   'IconGitMerge' |
   'IconGitPullRequestClosed' |
+  'IconGitPullRequestConflict' |
   'IconGitPullRequestDraft' |
   'IconGitPullRequest' |
   'IconGizmo' |
@@ -8514,6 +8705,7 @@ export type IconExportName =
   'IconGps' |
   'IconGradienter' |
   'IconGrain' |
+  'IconGrape' |
   'IconGraphOff' |
   'IconGraph' |
   'IconGrave2' |
@@ -8539,6 +8731,7 @@ export type IconExportName =
   'IconH4' |
   'IconH5' |
   'IconH6' |
+  'IconHammerDrill' |
   'IconHammerOff' |
   'IconHammer' |
   'IconHandClickOff' |
@@ -8695,6 +8888,7 @@ export type IconExportName =
   'IconHomeHeart' |
   'IconHomeInfinity' |
   'IconHomeLink' |
+  'IconHomeLock' |
   'IconHomeMinus' |
   'IconHomeMove' |
   'IconHomeOff' |
@@ -8745,10 +8939,12 @@ export type IconExportName =
   'IconHttpQue' |
   'IconHttpTraceOff' |
   'IconHttpTrace' |
+  'IconHulaHoop' |
   'IconIceCream2' |
   'IconIceCreamOff' |
   'IconIceCream' |
   'IconIceSkating' |
+  'IconIceberg' |
   'IconIconsOff' |
   'IconIcons' |
   'IconIdBadge2' |
@@ -8757,11 +8953,13 @@ export type IconExportName =
   'IconIdOff' |
   'IconId' |
   'IconIkosaedr' |
+  'IconImageGeneration' |
   'IconImageInPicture' |
   'IconInboxOff' |
   'IconInbox' |
   'IconIndentDecrease' |
   'IconIndentIncrease' |
+  'IconInfinity2' |
   'IconInfinityOff' |
   'IconInfinity' |
   'IconInfoCircle' |
@@ -8798,6 +8996,7 @@ export type IconExportName =
   'IconItalic' |
   'IconJacket' |
   'IconJetpack' |
+  'IconJetski' |
   'IconJewishStar' |
   'IconJoinBevel' |
   'IconJoinRound' |
@@ -8842,6 +9041,7 @@ export type IconExportName =
   'IconLaurelWreath2' |
   'IconLaurelWreath3' |
   'IconLaurelWreath' |
+  'IconLawnMower' |
   'IconLayersDifference' |
   'IconLayersIntersect2' |
   'IconLayersIntersect' |
@@ -8891,6 +9091,7 @@ export type IconExportName =
   'IconLayoutSidebar' |
   'IconLayout' |
   'IconLeaf2' |
+  'IconLeafMaple' |
   'IconLeafOff' |
   'IconLeaf' |
   'IconLegoOff' |
@@ -8985,6 +9186,7 @@ export type IconExportName =
   'IconLoadBalancer' |
   'IconLoader2' |
   'IconLoader3' |
+  'IconLoader4' |
   'IconLoaderQuarter' |
   'IconLoader' |
   'IconLocationBolt' |
@@ -9107,6 +9309,7 @@ export type IconExportName =
   'IconMapEast' |
   'IconMapExclamation' |
   'IconMapHeart' |
+  'IconMapLock' |
   'IconMapMinus' |
   'IconMapNorth' |
   'IconMapOff' |
@@ -9139,6 +9342,7 @@ export type IconExportName =
   'IconMapRoute' |
   'IconMapSearch' |
   'IconMapShare' |
+  'IconMapShield' |
   'IconMapSouth' |
   'IconMapStar' |
   'IconMapUp' |
@@ -9215,6 +9419,7 @@ export type IconExportName =
   'IconMenuDeep' |
   'IconMenuOrder' |
   'IconMenu' |
+  'IconMesh' |
   'IconMessage2Bolt' |
   'IconMessage2Cancel' |
   'IconMessage2Check' |
@@ -9297,6 +9502,7 @@ export type IconExportName =
   'IconMichelinStarGreen' |
   'IconMichelinStar' |
   'IconMickey' |
+  'IconMicrofrontends' |
   'IconMicrophone2Off' |
   'IconMicrophone2' |
   'IconMicrophoneOff' |
@@ -9305,6 +9511,7 @@ export type IconExportName =
   'IconMicroscope' |
   'IconMicrowaveOff' |
   'IconMicrowave' |
+  'IconMiddleware' |
   'IconMilitaryAward' |
   'IconMilitaryRank' |
   'IconMilkOff' |
@@ -9382,6 +9589,7 @@ export type IconExportName =
   'IconMoonStars' |
   'IconMoon' |
   'IconMoped' |
+  'IconMosque' |
   'IconMotorbike' |
   'IconMountainOff' |
   'IconMountain' |
@@ -9460,7 +9668,9 @@ export type IconExportName =
   'IconNoCopyright' |
   'IconNoCreativeCommons' |
   'IconNoDerivatives' |
+  'IconNoiseReduction' |
   'IconNorthStar' |
+  'IconNotdef' |
   'IconNoteOff' |
   'IconNote' |
   'IconNotebookOff' |
@@ -9598,6 +9808,7 @@ export type IconExportName =
   'IconOctahedronPlus' |
   'IconOctahedron' |
   'IconOld' |
+  'IconOlympicTorch' |
   'IconOlympicsOff' |
   'IconOlympics' |
   'IconOm' |
@@ -9631,6 +9842,7 @@ export type IconExportName =
   'IconParenthesesOff' |
   'IconParentheses' |
   'IconParkingCircle' |
+  'IconParkingMeter' |
   'IconParkingOff' |
   'IconParking' |
   'IconPasswordFingerprint' |
@@ -9664,6 +9876,7 @@ export type IconExportName =
   'IconPencilUp' |
   'IconPencilX' |
   'IconPencil' |
+  'IconPendulum' |
   'IconPennant2' |
   'IconPennantOff' |
   'IconPennant' |
@@ -9719,6 +9932,7 @@ export type IconExportName =
   'IconPhoneX' |
   'IconPhone' |
   'IconPhotoAi' |
+  'IconPhotoAlt' |
   'IconPhotoBitcoin' |
   'IconPhotoBolt' |
   'IconPhotoCancel' |
@@ -9771,6 +9985,7 @@ export type IconExportName =
   'IconPilcrow' |
   'IconPillOff' |
   'IconPill' |
+  'IconPillow' |
   'IconPills' |
   'IconPinEnd' |
   'IconPinInvoke' |
@@ -9778,6 +9993,7 @@ export type IconExportName =
   'IconPingPong' |
   'IconPinnedOff' |
   'IconPinned' |
+  'IconPipeline' |
   'IconPizzaOff' |
   'IconPizza' |
   'IconPlaceholder' |
@@ -9836,6 +10052,7 @@ export type IconExportName =
   'IconPlugOff' |
   'IconPlugX' |
   'IconPlug' |
+  'IconPlunger' |
   'IconPlusEqual' |
   'IconPlusMinus' |
   'IconPlus' |
@@ -9844,11 +10061,14 @@ export type IconExportName =
   'IconPodium' |
   'IconPointOff' |
   'IconPoint' |
+  'IconPointer2' |
   'IconPointerBolt' |
   'IconPointerCancel' |
   'IconPointerCheck' |
   'IconPointerCode' |
   'IconPointerCog' |
+  'IconPointerCollaboration2' |
+  'IconPointerCollaboration' |
   'IconPointerDollar' |
   'IconPointerDown' |
   'IconPointerExclamation' |
@@ -9910,7 +10130,10 @@ export type IconExportName =
   'IconQrcodeOff' |
   'IconQrcode' |
   'IconQuestionMark' |
+  'IconQueuePopIn' |
+  'IconQueuePopOut' |
   'IconQuoteOff' |
+  'IconQuoteOpen' |
   'IconQuote' |
   'IconQuotes' |
   'IconRadar2' |
@@ -10041,6 +10264,7 @@ export type IconExportName =
   'IconRotateDot' |
   'IconRotateRectangle' |
   'IconRotate' |
+  'IconRoulette' |
   'IconRoute2' |
   'IconRouteAltLeft' |
   'IconRouteAltRight' |
@@ -10059,6 +10283,7 @@ export type IconExportName =
   'IconRss' |
   'IconRubberStampOff' |
   'IconRubberStamp' |
+  'IconRugby' |
   'IconRuler2Off' |
   'IconRuler2' |
   'IconRuler3' |
@@ -10085,8 +10310,12 @@ export type IconExportName =
   'IconScaleOutlineOff' |
   'IconScaleOutline' |
   'IconScale' |
+  'IconScanCube' |
   'IconScanEye' |
+  'IconScanLetterA' |
+  'IconScanLetterT' |
   'IconScanPosition' |
+  'IconScanTraces' |
   'IconScan' |
   'IconSchemaOff' |
   'IconSchema' |
@@ -10118,6 +10347,7 @@ export type IconExportName =
   'IconSection' |
   'IconSeedlingOff' |
   'IconSeedling' |
+  'IconSegway' |
   'IconSelectAll' |
   'IconSelect' |
   'IconSelector' |
@@ -10134,6 +10364,7 @@ export type IconExportName =
   'IconServerOff' |
   'IconServerSpark' |
   'IconServer' |
+  'IconServerless' |
   'IconServicemark' |
   'IconSettings2' |
   'IconSettingsAi' |
@@ -10259,6 +10490,7 @@ export type IconExportName =
   'IconSkateboardOff' |
   'IconSkateboard' |
   'IconSkateboarding' |
+  'IconSketching' |
   'IconSkewX' |
   'IconSkewY' |
   'IconSkiJumping' |
@@ -10311,10 +10543,14 @@ export type IconExportName =
   'IconSpacingHorizontal' |
   'IconSpacingVertical' |
   'IconSpade' |
+  'IconSparkle2' |
+  'IconSparkleHighlight' |
+  'IconSparkle' |
   'IconSparkles2' |
   'IconSparkles' |
   'IconSpeakerphone' |
   'IconSpeedboat' |
+  'IconSphere2' |
   'IconSphereOff' |
   'IconSpherePlus' |
   'IconSphere' |
@@ -10503,6 +10739,9 @@ export type IconExportName =
   'IconStretching2' |
   'IconStretching' |
   'IconStrikethrough' |
+  'IconStrokeCurved' |
+  'IconStrokeDynamic' |
+  'IconStrokeStraight' |
   'IconSubmarine' |
   'IconSubscript' |
   'IconSubtask' |
@@ -10562,12 +10801,14 @@ export type IconExportName =
   'IconTag' |
   'IconTagsOff' |
   'IconTags' |
+  'IconTaiwanDollar' |
   'IconTallymark1' |
   'IconTallymark2' |
   'IconTallymark3' |
   'IconTallymark4' |
   'IconTallymarks' |
   'IconTank' |
+  'IconTarget2' |
   'IconTargetArrow' |
   'IconTargetOff' |
   'IconTarget' |
@@ -10607,6 +10848,7 @@ export type IconExportName =
   'IconTextRecognition' |
   'IconTextResize' |
   'IconTextScan2' |
+  'IconTextScanAi' |
   'IconTextSize' |
   'IconTextSpellcheck' |
   'IconTextWrapColumn' |
@@ -10720,6 +10962,7 @@ export type IconExportName =
   'IconTrendingDown' |
   'IconTrendingUp2' |
   'IconTrendingUp3' |
+  'IconTrendingUpDown' |
   'IconTrendingUp' |
   'IconTriangleInverted' |
   'IconTriangleMinus2' |
@@ -10755,6 +10998,7 @@ export type IconExportName =
   'IconUmbrellaOff' |
   'IconUmbrella' |
   'IconUnderline' |
+  'IconUnicycle' |
   'IconUniverse' |
   'IconUnlink' |
   'IconUpload' |
@@ -10773,6 +11017,7 @@ export type IconExportName =
   'IconUserExclamation' |
   'IconUserHeart' |
   'IconUserHexagon' |
+  'IconUserKey' |
   'IconUserMinus' |
   'IconUserOff' |
   'IconUserPause' |
@@ -10832,7 +11077,9 @@ export type IconExportName =
   'IconViewportShort' |
   'IconViewportTall' |
   'IconViewportWide' |
+  'IconVignette' |
   'IconVinyl' |
+  'IconVip2' |
   'IconVipOff' |
   'IconVip' |
   'IconVirusOff' |
@@ -10932,6 +11179,7 @@ export type IconExportName =
   'IconWorldHeart' |
   'IconWorldLatitude' |
   'IconWorldLongitude' |
+  'IconWorldMap' |
   'IconWorldMinus' |
   'IconWorldOff' |
   'IconWorldPause' |
@@ -10951,6 +11199,7 @@ export type IconExportName =
   'IconWritingSignOff' |
   'IconWritingSign' |
   'IconWriting' |
+  'IconXMark' |
   'IconXPowerY' |
   'IconX' |
   'IconXboxA' |
@@ -10963,6 +11212,7 @@ export type IconExportName =
   'IconYoga' |
   'IconZeppelinOff' |
   'IconZeppelin' |
+  'IconZeroConfig' |
   'IconZip' |
   'IconZodiacAquarius' |
   'IconZodiacAries' |
@@ -10996,6 +11246,7 @@ export type IconExportName =
   'IconAccessibleFilled' |
   'IconAdCircleFilled' |
   'IconAdFilled' |
+  'IconAdjustmentsHorizontalFilled' |
   'IconAdjustmentsFilled' |
   'IconAerialLiftFilled' |
   'IconAffiliateFilled' |
@@ -11250,6 +11501,7 @@ export type IconExportName =
   'IconChartPie3Filled' |
   'IconChartPie4Filled' |
   'IconChartPieFilled' |
+  'IconCheckFilled' |
   'IconChefHatFilled' |
   'IconCherryFilled' |
   'IconChessBishopFilled' |
@@ -11258,6 +11510,8 @@ export type IconExportName =
   'IconChessQueenFilled' |
   'IconChessRookFilled' |
   'IconChessFilled' |
+  'IconChevronDownFilled' |
+  'IconChevronRightFilled' |
   'IconChristmasTreeFilled' |
   'IconCircleArrowDownLeftFilled' |
   'IconCircleArrowDownRightFilled' |
@@ -11324,6 +11578,7 @@ export type IconExportName =
   'IconCircleXFilled' |
   'IconCircleFilled' |
   'IconCirclesFilled' |
+  'IconClickFilled' |
   'IconClipboardCheckFilled' |
   'IconClipboardDataFilled' |
   'IconClipboardListFilled' |
@@ -11378,6 +11633,7 @@ export type IconExportName =
   'IconCopyMinusFilled' |
   'IconCopyPlusFilled' |
   'IconCopyXFilled' |
+  'IconCopyFilled' |
   'IconCopyleftFilled' |
   'IconCopyrightFilled' |
   'IconCreditCardFilled' |
@@ -11392,8 +11648,11 @@ export type IconExportName =
   'IconCrownFilled' |
   'IconCurrentLocationFilled' |
   'IconDashboardFilled' |
+  'IconDatabaseFilled' |
   'IconDeviceCctvFilled' |
   'IconDeviceDesktopFilled' |
+  'IconDeviceFloppyFilled' |
+  'IconDeviceGamepad2Filled' |
   'IconDeviceGamepad3Filled' |
   'IconDeviceGamepadFilled' |
   'IconDeviceHeartMonitorFilled' |
@@ -11424,6 +11683,9 @@ export type IconExportName =
   'IconDirectionsFilled' |
   'IconDiscFilled' |
   'IconDiscountFilled' |
+  'IconDotsVerticalFilled' |
+  'IconDotsFilled' |
+  'IconDownloadFilled' |
   'IconDropCircleFilled' |
   'IconDropletHalf2Filled' |
   'IconDropletHalfFilled' |
@@ -11434,6 +11696,7 @@ export type IconExportName =
   'IconEaseInControlPointFilled' |
   'IconEaseInOutControlPointsFilled' |
   'IconEaseOutControlPointFilled' |
+  'IconEditFilled' |
   'IconEggCrackedFilled' |
   'IconEggFriedFilled' |
   'IconEggFilled' |
@@ -11446,6 +11709,7 @@ export type IconExportName =
   'IconExclamationCircleFilled' |
   'IconExplicitFilled' |
   'IconExposureFilled' |
+  'IconExternalLinkFilled' |
   'IconEyeTableFilled' |
   'IconEyeFilled' |
   'IconEyeglass2Filled' |
@@ -11533,6 +11797,7 @@ export type IconExportName =
   'IconGuitarPickFilled' |
   'IconHanger2Filled' |
   'IconHeadphonesFilled' |
+  'IconHeadsetFilled' |
   'IconHeartBrokenFilled' |
   'IconHeartFilled' |
   'IconHelicopterLandingFilled' |
@@ -11543,6 +11808,7 @@ export type IconExportName =
   'IconHelpSquareRoundedFilled' |
   'IconHelpSquareFilled' |
   'IconHelpTriangleFilled' |
+  'IconHelpFilled' |
   'IconHexagonLetterAFilled' |
   'IconHexagonLetterBFilled' |
   'IconHexagonLetterCFilled' |
@@ -11582,10 +11848,12 @@ export type IconExportName =
   'IconHexagonNumber9Filled' |
   'IconHexagonPlusFilled' |
   'IconHexagonFilled' |
+  'IconHome2Filled' |
   'IconHomeFilled' |
   'IconHospitalCircleFilled' |
   'IconHourglassFilled' |
   'IconIconsFilled' |
+  'IconIdFilled' |
   'IconInfoCircleFilled' |
   'IconInfoHexagonFilled' |
   'IconInfoOctagonFilled' |
@@ -11656,6 +11924,10 @@ export type IconExportName =
   'IconLibraryPlusFilled' |
   'IconLibraryFilled' |
   'IconLifebuoyFilled' |
+  'IconLinkFilled' |
+  'IconListCheckFilled' |
+  'IconListDetailsFilled' |
+  'IconListFilled' |
   'IconLivePhotoFilled' |
   'IconLiveViewFilled' |
   'IconLocationFilled' |
@@ -11672,11 +11944,13 @@ export type IconExportName =
   'IconMedicalCrossFilled' |
   'IconMeepleFilled' |
   'IconMelonFilled' |
+  'IconMenu2Filled' |
   'IconMessage2Filled' |
   'IconMessageChatbotFilled' |
   'IconMessageCircleFilled' |
   'IconMessageReportFilled' |
   'IconMessageFilled' |
+  'IconMessagesFilled' |
   'IconMeteorFilled' |
   'IconMichelinStarFilled' |
   'IconMickeyFilled' |
@@ -11715,6 +11989,7 @@ export type IconExportName =
   'IconPanoramaVerticalFilled' |
   'IconParkingCircleFilled' |
   'IconPawFilled' |
+  'IconPencilFilled' |
   'IconPennant2Filled' |
   'IconPennantFilled' |
   'IconPentagonFilled' |
@@ -11761,6 +12036,7 @@ export type IconExportName =
   'IconPlayerTrackNextFilled' |
   'IconPlayerTrackPrevFilled' |
   'IconPlaylistFilled' |
+  'IconPlusFilled' |
   'IconPointFilled' |
   'IconPointerFilled' |
   'IconPolaroidFilled' |
@@ -11793,9 +12069,13 @@ export type IconExportName =
   'IconRosetteFilled' |
   'IconSaladFilled' |
   'IconSatelliteFilled' |
+  'IconScaleFilled' |
+  'IconSchoolFilled' |
   'IconScubaDivingTankFilled' |
+  'IconSearchFilled' |
   'IconSectionFilled' |
   'IconSeedlingFilled' |
+  'IconSendFilled' |
   'IconSettingsFilled' |
   'IconShieldCheckFilled' |
   'IconShieldCheckeredFilled' |
@@ -11963,10 +12243,12 @@ export type IconExportName =
   'IconTestPipe2Filled' |
   'IconThumbDownFilled' |
   'IconThumbUpFilled' |
+  'IconTicketFilled' |
   'IconTiltShiftFilled' |
   'IconTimelineEventFilled' |
   'IconToggleLeftFilled' |
   'IconToggleRightFilled' |
+  'IconToolsKitchen2Filled' |
   'IconTrainFilled' |
   'IconTransformFilled' |
   'IconTransitionBottomFilled' |
@@ -11991,8 +12273,10 @@ export type IconExportName =
   'IconWindmillFilled' |
   'IconWindsockFilled' |
   'IconWomanFilled' |
+  'IconWorldFilled' |
   'IconWritingSignFilled' |
   'IconWritingFilled' |
+  'IconXFilled' |
   'IconXboxAFilled' |
   'IconXboxBFilled' |
   'IconXboxXFilled' |
