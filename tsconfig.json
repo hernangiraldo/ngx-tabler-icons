@@ -13,12 +13,8 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "paths": {
-      "ngx-tabler-icons": [
-        "dist/ngx-tabler-icons"
-      ],
-      "ngx-tabler-icons/icons": [
-        "dist/ngx-tabler-icons/icons"
-      ]
+      "ngx-tabler-icons": ["dist/ngx-tabler-icons"],
+      "ngx-tabler-icons/icons": ["dist/ngx-tabler-icons/icons"]
     },
     "declaration": false,
     "experimentalDecorators": true,
@@ -26,11 +22,7 @@
     "importHelpers": true,
     "target": "ES2022",
     "module": "ES2022",
-    "useDefineForClassFields": false,
-    "lib": [
-      "ES2022",
-      "dom"
-    ]
+    "useDefineForClassFields": false
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
