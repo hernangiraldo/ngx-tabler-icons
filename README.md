@@ -137,6 +137,8 @@ No consumer API migration is required. The major version change indicates that v
 npm install ngx-tabler-icons@22
 ```
 
+Version 22.1.0 renames 16 icons to match Tabler. See the [changelog](https://github.com/hernangiraldo/ngx-tabler-icons/blob/main/projects/ngx-tabler-icons/CHANGELOG.md) for the previous and new names.
+
 ## Migrating from 1.x or 2.x
 
 Versions 1.x and 2.x used generated components and modules. To migrate to the registry-based API available since 3.0.0:
@@ -170,7 +172,7 @@ pnpm run pack
 
 - `pnpm build` and `pnpm build:lib` build only the publishable `ngx-tabler-icons` library.
 - `pnpm build:app` builds the local demo application. Because the demo consumes the packaged library, build the library first after a clean checkout.
-- `pnpm run pack` builds the library and creates `dist/ngx-tabler-icons-22.0.0.tgz` for local installation testing before publishing.
+- `pnpm run pack` builds the library and creates `dist/ngx-tabler-icons-22.1.0.tgz` for local installation testing before publishing.
 - `pnpm watch` watches the library.
 - `pnpm watch:app` watches the demo application.
 - `pnpm start` serves the demo application.
@@ -180,7 +182,13 @@ The primary public API is maintained in `projects/ngx-tabler-icons/src/public-ap
 Install the generated tarball from a consuming project using its relative or absolute path:
 
 ```bash
-pnpm add ../ngx-tabler-icons/dist/ngx-tabler-icons-22.0.0.tgz
+pnpm add ../ngx-tabler-icons/dist/ngx-tabler-icons-22.1.0.tgz
+```
+
+When testing a rebuilt tarball with the same package version, force the reinstall so the consuming project does not reuse the previously installed artifact:
+
+```bash
+pnpm add --force ../ngx-tabler-icons/dist/ngx-tabler-icons-22.1.0.tgz
 ```
 
 Use `pnpm run pack` rather than `pnpm pack`: the explicit `run` ensures that pnpm executes this repository's script, including the production library build.
